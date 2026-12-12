@@ -621,7 +621,7 @@ html[lang=ko] body{word-break:keep-all}
 #compare,#calc{scroll-margin-top:64px}
 @media (max-width:700px){.row .meta .num{font-size:13px;display:block;margin-bottom:6px}.cmp{padding:20px 16px}.cmps{gap:10px}.cmps select{font-size:15px;padding:0 8px}#cmpt{--w:92px}#cmpt thead th{width:92px}#cmpt td,#cmpt th{font-size:15px;padding-right:8px}#cmpt tr>th{font-size:14px}#cmpt thead img{max-width:100%;max-height:20px}#cmpt td small{display:block;margin:2px 0 0}
 .cr{grid-template-columns:minmax(0,1fr);gap:8px}.m-b2b .lead{display:block!important}.arts{display:flex!important}#data .lead,#compare .lead{display:block}.score b{min-width:0!important}.rank td.sc b{font-size:24px}.rank.short~.rkn{margin-top:16px}}
-</style>
+.bkl:hover b{text-decoration:underline;text-underline-offset:3px}.cmpl{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px}</style>
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js')</script>
@@ -787,7 +787,7 @@ html[lang=ko] body{word-break:keep-all}
 <section class="sec band" id="compare"><div class="wrap">
   <div class="sec-head rv"><div><h2 class="disp">브로커 둘을 나란히 비교하세요</h2><p class="lead">계산기와 순위에 쓰는 값을 그대로 보여 줍니다. 값을 누르면 공식 페이지가 열립니다.</p></div></div>
   <div class="cmp rv"><div class="cmps"><label>첫 번째 브로커<select id="ca"></select></label><label>두 번째 브로커<select id="cb"></select></label></div><div id="cmpt" aria-live="polite"></div>
-  <p class="rkn">두 곳 모두 평균 스프레드를 공개한 항목에만 더 낮은 값을 굵게 표시합니다.</p></div>
+  <p class="rkn">두 곳 모두 평균 스프레드를 공개한 항목에만 더 낮은 값을 굵게 표시합니다.</p><p class="cmpl" id="cmpl"></p></div>
 </div></section>
 
 
@@ -2084,7 +2084,7 @@ function rank(){
   $('#rk').className='rank rv in k-'+tab+($('#rk').classList.contains('short')?' short':'');$('#rkh').textContent={cost:'EUR/USD 스프레드',reg:'확인한 라이선스',dep:'최소 입금'}[tab];
   $('#rk tbody').innerHTML=rows.map(b=>`<tr>
     <td class="n num">${b.sponsored||!has(b)?'—':no(b)}</td>
-    <td><div class="bk"><div class="lg"><img src="${L[b.id]}" alt="${b.name}"></div><div><b style="font-weight:600">${b.name}</b>${b.sponsored?'<small class="tag">스폰서</small>':''}</div></div></td>
+    <td><div class="bk"><div class="lg"><img src="${L[b.id]}" alt="${b.name}"></div><div><a class="bkl" href="/brokers/${b.id}/"><b style="font-weight:600">${b.name}</b></a>${b.sponsored?'<small class="tag">스폰서</small>':''}</div></div></td>
     <td class="sc"><div class="score num"><b>${V(b)}</b><div class="bar">${has(b)?`<i style="--w:${val(b)/mx}"></i>`:''}</div></div></td>
     <td class="sp2 num hide-t" data-l="EUR/USD ">${S(b)==null?'확인 중':src(b.standard,'EURUSD')+' '+sp1(S(b))+'핍'}</td>
     <td class="num md" data-l="최소 입금 ">${b.depS?`<a href="${b.depS}" target="_blank" rel="noopener">${b.depT}</a>`:b.depT}</td>
@@ -2101,7 +2101,7 @@ rank();
  const f=()=>{const x=BK[A.value],y=BK[B.value],R=['EURUSD','GBPUSD','USDJPY','XAUUSD'],p=k=>DATA.pairs[k].label,cm=b=>({h:b.raw.csrc?`<a href="${b.raw.csrc}" target="_blank" rel="noopener"><b>$${b.raw.comm}</b></a> <small>왕복</small>`:'계좌 없음'}),dp=b=>({h:b.depS?`<a href="${b.depS}" target="_blank" rel="noopener"><b>${b.depT}</b></a>`:b.depT}),g=t=>`<tr class="g"><th colspan="3">${t}</th></tr>`;
   const hd=b=>`<td><img src="${L[b.id]}" alt="${b.name}"></td>`;
   $('#cmpt').innerHTML=`<table class="num"><thead><tr><th></th>${hd(x)}${hd(y)}</tr></thead><tbody>${g('일반 계좌 스프레드')}${['US500','NAS100',...R].map(k=>row(p(k),c(x.standard,k),c(y.standard,k))).join('')}${g('로우 계좌')}${R.map(k=>row(p(k),c(x.raw,k),c(y.raw,k))).join('')}${row('1랏 수수료',cm(x),cm(y))}${g('계좌와 라이선스')}${row('최소 입금',dp(x),dp(y))}${row('확인한 라이선스',{h:`<b>${x.licn}건</b><small>${x.regs.join(', ')}</small>`},{h:`<b>${y.licn}건</b><small>${y.regs.join(', ')}</small>`})}</tbody></table>`};
- A.onchange=B.onchange=f;f()})();
+ A.onchange=B.onchange=()=>{f();pl()};const pl=()=>{const x=A.value,y=B.value;$('#cmpl').innerHTML=x===y?'':`<a class="link" href="/compare/${[x,y].sort().join('-vs-')}/">${BK[x].name} vs ${BK[y].name} 정리 페이지</a><a class="link" href="/compare/">다른 조합 보기</a>`};f();pl()})();
 
 
 (function(){const SP=[['windsor','Windsor Brokers'],['fpmarkets','FP Markets'],['tradequo','TradeQuo'],['orbis','Orbis'],['tradingsphere','TradingSphere']];
