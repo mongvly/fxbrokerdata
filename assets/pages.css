@@ -1,4 +1,4 @@
-@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-display:block;src:url(/assets/f70a452a1991.woff2) format("woff2-variations")}
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-display:block;src:url(/assets/538bb4a59c15.woff2) format("woff2-variations")}
 
 :root{
   --ink:#0D1B2A;--ink2:#46576A;--ink3:#7B8899;--line:#E4E9EF;--line2:#EEF2F6;
@@ -547,6 +547,17 @@ article .sm{font-size:17px;margin-bottom:24px}article>p:not([class]){font-size:1
 .tb th,.tb td{font-size:15px}}
 
 @media (min-width:701px) and (max-width:1080px){.nw{grid-template-columns:160px 64px minmax(0,1fr);gap:20px}.nw .th{width:160px}.nw time{display:none}}
+
+.lnw{border-top:0}
+.lnw ol{list-style:none;display:grid;gap:20px}
+.lnc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;padding:16px;margin:0 -16px;border-radius:14px;transition:background .2s}
+.lnc:hover{background:var(--band)}
+.lnc img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--band)}
+.lnc b{display:block;font-size:clamp(22px,2.2vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.3;word-break:keep-all}
+.lnc .s{display:block;margin-top:10px;color:var(--ink2);line-height:1.6;word-break:keep-all}
+.lnc small{display:block;margin-top:14px;font-size:14px;color:var(--ink3)}
+@media (max-width:700px){.lnc{grid-template-columns:minmax(0,1fr);gap:14px;padding:12px;margin:0 -12px}}
+.lnk{white-space:normal;display:inline}
 
 .doc{max-width:760px;padding-top:72px;padding-bottom:110px}.doc h1{font-size:clamp(32px,4vw,44px);letter-spacing:-.04em;line-height:1.25;font-weight:750;word-break:keep-all}.doc .sm{font-size:18px;line-height:1.65;color:var(--ink2);margin:12px 0 44px;word-break:keep-all}.doc h2{font-size:22px;letter-spacing:-.02em;font-weight:700;margin:44px 0 10px}.doc p,.doc li{font-size:17px;line-height:1.75;word-break:keep-all}.doc p+p{margin-top:12px}.doc ul{padding-left:20px;margin:10px 0}.doc li{margin:6px 0}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a.btn{text-decoration:none;margin-top:28px}.doc table{width:100%;border-collapse:collapse;margin:14px 0}.doc th,.doc td{text-align:left;border-top:1px solid var(--line);padding:13px 14px 13px 0;font-size:16px;line-height:1.6;vertical-align:top}.doc th{font-weight:600;width:132px}
 @media (max-width:700px){.doc{padding-top:40px;padding-bottom:72px}.doc th{width:96px}}
