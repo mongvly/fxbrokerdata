@@ -41,3 +41,6 @@ $$('.lc').forEach(b=>{const o=b.querySelector('.lco'),run=()=>{let bad=false;
 (()=>{let i=0;const x=$('#spx'),a=$('#spa');setInterval(()=>{if(document.hidden)return;x.classList.add('out');setTimeout(()=>{i=(i+1)%SP.length;const [,n,u,l]=SP[i];x.innerHTML=`<img src="${l}" alt="${n}"><span class="hide-m">${n} 계좌 유형·수수료 확인</span>`;a.href=u;x.classList.remove('out')},350)},5000)})();
 addEventListener('scroll',()=>$('#hd').classList.toggle('scrolled',scrollY>8),{passive:true});
 paint();
+
+// 새 형식 강의의 확인 문제: 누르면 정답·오답 표시와 해설
+document.querySelectorAll('.q1').forEach(q=>{const bs=[...q.querySelectorAll('button')],a=+q.dataset.a,w=q.querySelector('.why');bs.forEach((b,i)=>b.onclick=()=>{bs.forEach((x,k)=>{x.disabled=true;if(k===a)x.className='ok'});if(i!==a)b.className='no';w.hidden=false;w.insertAdjacentHTML('afterbegin',`<b class="${i===a?'up':'dn'}">${i===a?'맞았습니다.':'틀렸습니다.'}</b> `)})});
