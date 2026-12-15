@@ -14,7 +14,7 @@ function filt(c){
 }
 function menu(o){document.body.classList.toggle('menu',o);$('.burger').setAttribute('aria-expanded',o)}
 const B=$('.burger');B.onclick=()=>menu(!document.body.classList.contains('menu'));
-const nc=new URLSearchParams(location.search).get('c')||'all',go=c=>{history.replaceState(null,'',c==='all'?'/news/':'/news/?c='+c);filt(c)};
+const nc=new URLSearchParams(location.search).get('c')||'all',go=c=>{history.replaceState(null,'',c==='all'?location.pathname:location.pathname+'?c='+c);filt(c)};
 $$('.nl .tab').forEach(t=>t.onclick=()=>go(t.dataset.c));
 if($('.nl'))filt($(`.nl .tab[data-c="${CSS.escape(nc)}"]`)?nc:'all');
 document.addEventListener('click',e=>{
@@ -38,7 +38,7 @@ $$('.lc').forEach(b=>{const o=b.querySelector('.lco'),run=()=>{let bad=false;
   o.innerHTML=bad?'<span>값을 다시 확인해 주세요. 0보다 큰 숫자를 넣고, 비율은 100보다 작아야 합니다.</span>':`<b>${r}</b><span>${t}</span>`};
   b.oninput=run;run()});
 
-(()=>{let i=0;const x=$('#spx'),a=$('#spa');setInterval(()=>{if(document.hidden)return;x.classList.add('out');setTimeout(()=>{i=(i+1)%SP.length;const [,n,u,l]=SP[i];x.innerHTML=`<img src="${l}" alt="${n}"><span class="hide-m">${n} 계좌 유형·수수료 확인</span>`;a.href=u;x.classList.remove('out')},350)},5000)})();
+(()=>{let i=0;const x=$('#spx'),a=$('#spa');setInterval(()=>{if(document.hidden)return;x.classList.add('out');setTimeout(()=>{i=(i+1)%SP.length;const [,n,u,l]=SP[i];x.innerHTML=`<img src="${l}" alt="${n}"><span class="hide-m">${n} ${document.documentElement.lang==='en'?'account types and fees':'계좌 유형·수수료 확인'}</span>`;a.href=u;x.classList.remove('out')},350)},5000)})();
 addEventListener('scroll',()=>$('#hd').classList.toggle('scrolled',scrollY>8),{passive:true});
 paint();
 
