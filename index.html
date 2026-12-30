@@ -9,7 +9,7 @@
 <link rel="icon" href="/assets/d3a2cb965a30.png">
 <link rel="stylesheet" href="https://use.typekit.net/uqt5msu.css">
 <style>
-@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:block;src:url(/assets/44033e9e202f.woff2) format("woff2-variations")}
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:block;src:url(/assets/d15e896d97dd.woff2) format("woff2-variations")}
 
 :root{
   --ink:#0D1B2A;--ink2:#46576A;--ink3:#7B8899;--line:#E4E9EF;--line2:#EEF2F6;
@@ -593,7 +593,7 @@ html[lang=ko] body{word-break:keep-all}
 .rank tr{grid-template-columns:44px minmax(0,1fr) auto 40px;gap:12px 12px;padding:20px 0}#rk td.n{grid-row:1/3;font-size:44px;line-height:1;font-weight:750;letter-spacing:-.06em;color:var(--ink)}.rank .bk .lg{height:auto}.rank .bk img{max-height:26px}
 .rank td.sc{display:contents}.rank td.sc .score{display:contents}.rank td.sc b{grid-column:3;grid-row:1;font-size:26px;letter-spacing:-.04em}.rank td.sc .bar{display:block;grid-column:2/5;grid-row:2;width:100%;height:10px;border-radius:4px}.rank td.sc .bar i{border-radius:4px}.rank td.md{display:none}
 .rank td:last-child{grid-column:4;grid-row:1}.rank td:last-child .btn{font-size:0;width:40px;height:40px;padding:0;border-radius:50%}.rank td:last-child .btn:after{content:"→";font-size:17px}
-.rank.short tr:nth-child(n+6){display:none}.rank .tag{display:inline}#rk tr:first-child td.n{font-size:0}.rank tr:first-child .n:after{content:"스폰서";font-size:13px;letter-spacing:-.02em;line-height:28px;font-weight:600;color:var(--green-t)}.rkb{display:block;width:100%;height:52px;margin-top:20px;border:0;border-radius:12px;background:var(--band);font:600 16px var(--sans);color:var(--ink)}
+.rank.short tr:nth-child(n+6){display:none}.rank .tag{display:inline}.rkb{display:block;width:100%;height:52px;margin-top:20px;border:0;border-radius:12px;background:var(--band);font:600 16px var(--sans);color:var(--ink)}
 
 #licence .sec-head{display:block}.lc{gap:20px}#lcb{display:flex;overflow-x:auto;margin:0 calc(var(--pad)*-1);padding:2px var(--pad);scrollbar-width:none}.lcb button{flex:none;width:132px;height:64px}
 .lcr{border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 24px 48px -28px rgba(13,27,42,.35)}.lch{background:var(--ink);color:#fff;padding:22px 20px}.lch h3{font-size:24px}.lch span{color:#B9C5D2}.lcr table{border:0}.lcr tbody{display:block;padding:0 20px}.lcr tr:first-child{border-top:0}.lcr td b{font-size:22px;letter-spacing:-.03em}.lcr td:nth-child(3){font-size:20px}.lcr dl{margin:0 20px}.lcn{padding:0 20px 22px}
@@ -621,13 +621,39 @@ html[lang=ko] body{word-break:keep-all}
 #compare,#calc{scroll-margin-top:64px}
 @media (max-width:700px){.row .meta .num{font-size:13px;display:block;margin-bottom:6px}.cmp{padding:20px 16px}.cmps{gap:10px}.cmps select{font-size:15px;padding:0 8px}#cmpt{--w:92px}#cmpt thead th{width:92px}#cmpt td,#cmpt th{font-size:15px;padding-right:8px}#cmpt tr>th{font-size:14px}#cmpt thead img{max-width:100%;max-height:20px}#cmpt td small{display:block;margin:2px 0 0}
 .cr{grid-template-columns:minmax(0,1fr);gap:8px}.m-b2b .lead{display:block!important}.arts{display:flex!important}#data .lead,#compare .lead{display:block}.score b{min-width:0!important}.rank td.sc b{font-size:24px}.rank.short~.rkn{margin-top:16px}}
+
+
+.bfx{background:#fff;border-bottom:1px solid #E4E9EE}.bfx .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;padding-top:64px;padding-bottom:64px}
+.bfx b{display:block;font-size:40px;line-height:1.15;font-weight:800;letter-spacing:-.03em}.bfx span{display:block;margin-top:10px;font-size:16px;line-height:1.5;color:var(--ink2)}
+.bpk{background:#F4F6F8;padding:128px 0}#pick{scroll-margin-top:120px}
+.bhd{margin-bottom:56px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}.bhd h2{font-size:42px;line-height:1.3;letter-spacing:-.03em;font-weight:800;text-wrap:balance;word-break:keep-all}.bhd p{margin-top:16px;font-size:18px;line-height:1.7;color:var(--ink2);word-break:keep-all}.bhd>span{font-size:15px;color:var(--ink2);white-space:nowrap}
+.bcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.bc{background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:110px;box-shadow:0 1px 2px rgba(13,27,42,.06),0 16px 40px -24px rgba(13,27,42,.25);transition:transform .25s,box-shadow .25s}.bc:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(13,27,42,.06),0 28px 56px -28px rgba(13,27,42,.35)}
+.bcp{position:relative;display:block;aspect-ratio:6/5;overflow:hidden;background:#222}.bcp img{width:100%;height:100%;object-fit:cover}.bcp:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,30,0) 35%,rgba(10,20,30,.78))}
+.bcp span{position:absolute;left:48px;bottom:40px;z-index:1;color:#fff;font-size:96px;line-height:1;font-weight:800;letter-spacing:-.04em;font-variant-numeric:normal}.bcp span small{font-size:.4em;font-weight:700;margin-left:4px;letter-spacing:-.02em}
+.bcb{padding:44px 48px 48px;display:flex;flex-direction:column;flex:1}.bcl{height:34px;width:auto;max-width:200px;object-fit:contain;object-position:left}
+.bc h3{margin-top:32px;font-size:28px;line-height:1.4;font-weight:700;letter-spacing:-.03em;word-break:keep-all}
+.bc dl{margin-top:36px}.bc dl div{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-top:1px solid #E4E9EE;font-size:18px;line-height:1.5}.bc dt{color:var(--ink2);white-space:nowrap}.bc dd{font-weight:600;text-align:right}.bc dd a:hover{text-decoration:underline;text-underline-offset:3px}
+.bcn{margin-top:auto;padding-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.bcn .btn{height:56px;padding:0 16px;font-size:17px;width:auto}
+.bnt{margin-top:40px;font-size:14px;line-height:1.7;color:var(--ink3);word-break:keep-all}.bdt{display:none}
+@media (max-width:1180px){.bcs{gap:24px}.bcp span{left:32px;bottom:28px;font-size:72px}.bcb{padding:32px 32px 36px}.bc h3{font-size:22px}.bc dl div{font-size:16px;padding:16px 0}.bcn .btn{height:50px;font-size:16px}}
+#calc .calc{transform:none;max-width:none}.score a:hover{text-decoration:underline;text-underline-offset:4px}
+.row .meta i:not(.a):not(.c){font-style:normal;font-weight:600;color:var(--green-t);margin-right:6px}
+@media (max-width:700px){
+ #calc{background:var(--ink);color:#fff;padding:var(--sy) 0}#calc>.wrap{padding:0}#calc .sec-head{padding:0 var(--pad);margin-bottom:28px}#calc .sec-head .lead{color:#B9C5D2}#calc .calc{background:none;box-shadow:none;border-radius:0}#calc .calc:before{display:none}#calc .calc-b{padding-top:0}#calc .sum .sv{font-size:clamp(40px,12.5vw,52px)}
+ #rk .bk>div:last-child{display:block}#rk .bk>div:last-child b{display:none}#rk .bk{flex-direction:column;align-items:flex-start;gap:4px}#rk .tag{margin:0}
+.bfx .wrap{grid-template-columns:1fr 1fr;gap:32px 24px;padding-top:48px;padding-bottom:48px}.bfx b{font-size:32px}.bfx span{margin-top:6px;font-size:15px}
+ .bpk{padding:88px 0}.bhd{display:block;margin-bottom:32px}.bhd h2{font-size:30px;line-height:1.35}.bhd p{margin-top:12px;font-size:16px}.bhd>span{display:block;margin-top:12px;font-size:14px}
+ .bcs{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad)*-1);padding:4px var(--pad) 28px;scrollbar-width:none}.bcs::-webkit-scrollbar{display:none}.bc{flex:0 0 84%;scroll-snap-align:start;scroll-margin-left:var(--pad)}.bc:hover{transform:none}
+ .bcp span{left:24px;bottom:20px;font-size:56px}.bcb{padding:24px 24px 28px}.bc h3{margin-top:20px;font-size:20px}.bc dl{margin-top:20px}.bc dl div{font-size:15px;padding:14px 0}.bcn{padding-top:28px;gap:8px}.bcn .btn{height:48px;font-size:15px}.bcl{height:26px}
+ .bdt{display:flex;justify-content:center;gap:8px;margin-top:4px}.bdt i{width:8px;height:8px;border-radius:50%;background:#C7D0D9;transition:width .2s}.bdt i.on{background:var(--ink);width:24px;border-radius:4px}.bnt{margin-top:28px;font-size:13px}}
 .bkl:hover b{text-decoration:underline;text-underline-offset:3px}.cmpl{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px}</style>
 </head>
 <body class="no-js">
-<script>document.body.classList.remove('no-js')</script>
+<script>const SPN=new Set(['windsor','tradingsphere','tradequo','fpmarkets']);document.body.classList.remove('no-js')</script>
 
 <div class="strip"><div class="wrap">
-  <em>스폰서</em><span id="spx" class="spx"><img src="/assets/e64ee06abd44.png" alt="Windsor Brokers"><span class="hide-m">윈저브로커스 계좌 유형·수수료 확인</span></span><a href="https://windsorbrokers.com/" id="spa" data-b="windsor" data-p="strip" target="_blank" rel="sponsored noopener">자세히 보기 →</a>
+  <span id="spx" class="spx"><img src="/assets/e64ee06abd44.png" alt="Windsor Brokers"><span class="hide-m">윈저브로커스 계좌 유형·수수료 확인</span></span><a href="https://windsorbrokers.com/" id="spa" data-b="windsor" data-p="strip" target="_blank" rel="sponsored noopener">자세히 보기 →</a>
 </div></div>
 
 <header id="hd"><div class="wrap nav">
@@ -716,7 +742,27 @@ html[lang=ko] body{word-break:keep-all}
   <div class="h3d"><div class="h3i" id="h3i" style="aspect-ratio:786/1541"><picture><source media="(max-width:1080px)" srcset="/assets/f48c978e6d36.webp"><img class="env" src="/assets/d25c1e4bf735.webp" alt=""></picture><img src="/assets/483a211d93ce.webp" alt="거래 한 건을 뜻하는 초록 캔들 모양 기계에서 비용 조각 세 개가 떨어져 나온 그림"><canvas id="hcv" aria-hidden="true"></canvas><ul><li style="--x:96.8%;--y:25.0%"><b>스프레드</b><span>살 때와 팔 때의 가격 차이</span></li><li style="--x:87.9%;--y:37.9%"><b>수수료</b><span>거래량에 따라 붙는 비용</span></li><li style="--x:79.7%;--y:49.4%"><b>스왑</b><span>다음 날로 넘길 때 오가는 이자</span></li></ul></div></div></div>
 </section>
 
-<section class="dock" id="calc"><div class="wrap">
+
+<section class="bpk" id="pick"><div class="wrap">
+  <div class="bhd"><div><h2>브로커마다 강한 조건이 다릅니다</h2><p>네 곳의 대표 조건입니다. 숫자를 누르면 공식 자료가 열립니다.</p></div><span>2026.12.12 공식 자료 확인</span></div>
+  <div class="bcs" id="bcs"><article class="bc" id="pk-windsor"><a class="bcp" href="https://windsorbrokers.com/company/" target="_blank" rel="noopener" aria-label="1988년 출처 열기"><img src="/assets/59a373515c81.webp" alt="" loading="lazy"><span class="num">1988<small>년</small></span></a>
+      <div class="bcb"><img class="bcl" src="/assets/e64ee06abd44.png" alt="Windsor Brokers"><h3>38년 운영 이력이 보여 주는 안정성</h3>
+      <dl><div><dt>출금 처리</dt><dd><a href="https://windsorbrokers.com/products/trading-with-wb/deposit-withdrawals/" target="_blank" rel="noopener">신청 후 1영업일 안</a></dd></div><div><dt>최소 입금</dt><dd><a href="https://windsorbrokers.com/products/trading-with-wb/account-types/" target="_blank" rel="noopener">$50</a></dd></div></dl>
+      <div class="bcn"><a class="btn btn-ink" data-go="windsor">공식 사이트</a><a class="btn btn-ghost" href="/brokers/windsor/">자세히 보기</a></div></div></article><article class="bc" id="pk-tradingsphere"><a class="bcp" href="https://www.tradingsphere.com/ko/trading/account-types/" target="_blank" rel="noopener" aria-label="$50 출처 열기"><img src="/assets/08d93169c571.webp" alt="" loading="lazy"><span class="num">$50<small></small></span></a>
+      <div class="bcb"><img class="bcl" src="/assets/d33567857b6b.png" alt="TradingSphere"><h3>적은 금액으로 시작하는 네 단계 계좌</h3>
+      <dl><div><dt>출금 처리</dt><dd><a href="https://shared.gighl.com/TradingSphere/TradingSphere_Client_Service_Agreement.pdf" target="_blank" rel="noopener">보통 1~3영업일</a></dd></div><div><dt>거래 상품</dt><dd><a href="https://www.tradingsphere.com/ko/about-us/" target="_blank" rel="noopener">300종 이상</a></dd></div></dl>
+      <div class="bcn"><a class="btn btn-ink" data-go="tradingsphere">공식 사이트</a><a class="btn btn-ghost" href="/brokers/tradingsphere/">자세히 보기</a></div></div></article><article class="bc" id="pk-tradequo"><a class="bcp" href="https://framerusercontent.com/assets/Ajk9Nr55jtK1BWdG99rbQuzWME.pdf" target="_blank" rel="noopener" aria-label="268.75% 출처 열기"><img src="/assets/ad37905e029e.webp" alt="" loading="lazy"><span class="num">268.75<small>%</small></span></a>
+      <div class="bcb"><img class="bcl" src="/assets/480933a9bf5f.png" alt="TradeQuo"><h3>준비금 증명서를 공개합니다</h3>
+      <dl><div><dt>기준일</dt><dd><a href="https://framerusercontent.com/assets/Ajk9Nr55jtK1BWdG99rbQuzWME.pdf" target="_blank" rel="noopener">2025년 3월 14일</a></dd></div><div><dt>최소 입금</dt><dd><a href="https://tradequo.com/trading/account-types" target="_blank" rel="noopener">$1</a></dd></div></dl>
+      <div class="bcn"><a class="btn btn-ink" data-go="tradequo">공식 사이트</a><a class="btn btn-ghost" href="/brokers/tradequo/">자세히 보기</a></div></div></article><article class="bc" id="pk-fpmarkets"><a class="bcp" href="https://www.fpmarkets.com/ko-kr/indices/" target="_blank" rel="noopener" aria-label="0.25pt 출처 열기"><img src="/assets/dd9c61fd4d9f.webp" alt="" loading="lazy"><span class="num">0.25<small>pt</small></span></a>
+      <div class="bcb"><img class="bcl" src="/assets/ff01da0db40c.png" alt="FP Markets"><h3>S&P 500 지수 거래 비용이 가장 낮습니다</h3>
+      <dl><div><dt>평균 스프레드</dt><dd><a href="https://www.fpmarkets.com/ko-kr/indices/" target="_blank" rel="noopener">일반 계좌 0.25포인트</a></dd></div><div><dt>보상 기금</dt><dd><a href="https://financialcommission.org/participating-members-of-the-financial-commission/" target="_blank" rel="noopener">고객당 최대 €20,000</a></dd></div></dl>
+      <div class="bcn"><a class="btn btn-ink" data-go="fpmarkets">공식 사이트</a><a class="btn btn-ghost" href="/brokers/fpmarkets/">자세히 보기</a></div></div></article></div><div class="bdt" id="bdt"><i class="on"></i><i></i><i></i><i></i></div>
+  <p class="bnt">레이어즈 고객사를 소개하는 자리입니다. 아래 순위와 계산 결과에는 영향을 주지 않습니다. 해외 고객을 받는 법인 기준이며, 조건과 예외는 자세히 보기에 적었습니다. 사진: 위키미디어 공용 Julian Herzog(CC BY 4.0), kschneider2991(CC0), Buffy May(CC BY-SA 2.0), Balon Greyjoy(CC0), 흑백 처리.</p>
+</div></section>
+
+<section class="sec" id="calc"><div class="wrap">
+  <div class="sec-head rv"><div><h2 class="disp">이 거래, 실제 비용은 얼마일까요?</h2><p class="lead">스프레드와 수수료를 1회 거래와 1년 기준 달러 비용으로 바꿔 보여 드립니다.</p></div></div>
   <div class="calc rv">
     <div class="calc-h"><b>거래 비용 계산기</b><span class="live">기준일 <span id="asof"></span></span></div>
     <div class="calc-b">
@@ -762,7 +808,7 @@ html[lang=ko] body{word-break:keep-all}
 
 <section class="sec" id="rank"><div class="wrap">
   <div class="sec-head rv">
-    <div><h2 class="disp">기준에 따라 달라지는 브로커 순위</h2><p class="lead">기준을 고르면 공식 자료로 확인한 값만 놓고 순서를 다시 정합니다. 광고비는 순서에 영향을 주지 않으며, 스폰서는 따로 표시합니다.</p></div>
+    <div><h2 class="disp">기준에 따라 달라지는 브로커 순위</h2><p class="lead">고른 기준의 값으로만 순서를 정합니다. 광고비는 값과 순서에 반영하지 않습니다.</p></div>
   </div>
   <div class="tabs rv" id="tabs"></div>
   <table class="rank rv short" id="rk"><thead><tr><th></th><th>브로커</th><th id="rkh"></th><th class="hide-t">EUR/USD 스프레드</th><th>최소 입금</th><th class="hide-t">규제기관</th><th></th></tr></thead><tbody></tbody></table>
@@ -836,15 +882,15 @@ html[lang=ko] body{word-break:keep-all}
     <div class="tcard rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 28a8 8 0 0 0 11 0l6-6a8 8 0 0 0-11-11l-2 2"/><path d="M28 20a8 8 0 0 0-11 0l-6 6a8 8 0 0 0 11 11l2-2"/></svg><h3>모든 수치에 출처 표기</h3><p>스프레드·수수료·라이선스마다 브로커 공식 문서나 규제기관 등록부 링크를 함께 제공합니다.</p></div>
     <div class="tcard rv" style="--d:80ms"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="36" height="32" rx="4"/><path d="M6 19h36M15 5v9M33 5v9"/><path d="m18 30 4 4 8-8" stroke="#19C37D"/></svg><h3>확인한 날짜 표기</h3><p>공식 페이지를 본 날짜를 적습니다. 값이 없거나 단위가 분명하지 않으면 추정하지 않고 미공개나 확인 중으로 둡니다.</p></div>
     <div class="tcard rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><h3>정정 내역 공개</h3><p>틀린 값을 알려 주시면 확인한 뒤 고치고, 바뀐 내용과 날짜를 정정 기록에 남깁니다.</p></div>
-    <div class="tcard rv" style="--d:80ms"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24V8h16l20 20-16 16z"/><circle cx="15" cy="17" r="3"/></svg><h3>스폰서 명확히 표시</h3><p>브로커는 노출 자리를 살 수 있지만 순위는 살 수 없습니다. 모든 유료 노출에는 표시가 붙습니다.</p>
-      <div class="rgs"><div>순위<span>확인한 값으로만</span></div><div>노출 자리<span>항상 표시</span></div></div></div>
+    <div class="tcard rv" style="--d:80ms"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24V8h16l20 20-16 16z"/><circle cx="15" cy="17" r="3"/></svg><h3>노출과 순위는 따로</h3><p>브로커는 노출 자리를 살 수 있지만 순위는 살 수 없습니다.</p>
+      <div class="rgs"><div>순위<span>확인한 값으로만</span></div><div>노출 자리<span>순위와 별도</span></div></div></div>
   </div>
 </div></section>
 
 
 <section class="sec m-b2b"><div class="wrap">
     <h2 class="disp">브로커 담당자이신가요?</h2>
-    <p class="lead">공시 값이 바뀌었거나 잘못된 내용을 발견하면 알려 주세요. 스폰서 노출 문의도 받습니다. 노출은 항상 표시하고 순위에는 반영하지 않습니다.</p>
+    <p class="lead">공시 값이 바뀌었거나 잘못된 내용을 발견하면 알려 주세요. 노출 문의도 받습니다. 노출은 순위에 반영하지 않습니다.</p>
     <div class="cta"><a class="btn btn-ink" href="/contact/">문의하기</a><a class="btn btn-ghost" href="/disclosure/">광고와 수익 안내</a></div>
 </div></section>
 
@@ -979,7 +1025,7 @@ html[lang=ko] body{word-break:keep-all}
 </g>
 </svg></div>
   <div class="legal">
-    <p>brokerdata는 정보 제공 목적의 사이트이며 브로커나 투자 자문사가 아닙니다. 특정 브로커나 상품의 거래를 권유하지 않습니다. CFD는 레버리지로 인해 단기간에 큰 손실이 발생할 수 있는 복잡한 금융 상품입니다. 스폰서 여부는 순위에 영향을 주지 않습니다.</p>
+    <p>brokerdata는 정보 제공 목적의 사이트이며 브로커나 투자 자문사가 아닙니다. 특정 브로커나 상품의 거래를 권유하지 않습니다. CFD는 레버리지로 인해 단기간에 큰 손실이 발생할 수 있는 복잡한 금융 상품입니다. 제휴 여부는 순위에 영향을 주지 않습니다.</p>
   </div>
   <p class="credit">브로커 로고의 권리는 각 회사에 있습니다. 차트와 시세는 TradingView가 제공합니다.</p>
 </div></footer>
@@ -1992,10 +2038,10 @@ const $=s=>document.querySelector(s);
 document.getElementById('asof').textContent=DATA.asof;
 
 
-let st={pair:'US500',acct:'standard',lots:1,tm:20,cur:'',all:false};
+let st={pair:'EURUSD',acct:'standard',lots:1,tm:20,cur:'',all:false};
 function seg(el,items,key){el.innerHTML=items.map(([v,t])=>`<button data-v="${v}" class="${st[key]==v?'on':''}">${t}</button>`).join('');
   el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;el.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));calc()}}
-seg($('#pair'),Object.entries(DATA.pairs).map(([k,v])=>[k,v.label]),'pair');
+seg($('#pair'),Object.entries(DATA.pairs).sort((a,b)=>(b[0]==='EURUSD')-(a[0]==='EURUSD')).map(([k,v])=>[k,v.label]),'pair');
 seg($('#acct'),[['standard','일반'],['raw','로우 + 수수료']],'acct');
 $('#lots').oninput=e=>{st.lots=+e.target.value;$('#lotsv').textContent=st.lots.toFixed(1)+' 랏';calc()};
 const fmt=v=>'$'+v.toFixed(2);
@@ -2010,6 +2056,8 @@ document.querySelectorAll('.bn').forEach(e=>e.textContent=DATA.brokers.length);
 
 const BK=Object.fromEntries(DATA.brokers.map(b=>[b.id,b]));
 const go=(id,pl)=>{const b=BK[id];return `href="${b.aff||b.url}" data-b="${id}" data-p="${pl}" target="_blank" rel="${b.client?'sponsored ':''}noopener"`};
+(()=>{const c=document.getElementById('bcs');if(!c)return;c.addEventListener('scroll',()=>{const i=Math.round(c.scrollLeft/(c.firstElementChild.offsetWidth+16));document.querySelectorAll('#bdt i').forEach((d,j)=>d.classList.toggle('on',j===i))},{passive:true})})();
+document.querySelectorAll('[data-go]').forEach(a=>{const b=BK[a.dataset.go];a.href=b.aff||b.url;a.dataset.b=b.id;a.dataset.p='pick';a.target='_blank';a.rel='sponsored noopener'});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-b]');if(!a)return;const ev={broker:a.dataset.b,placement:a.dataset.p,instrument:st.pair};
   (window.dataLayer=window.dataLayer||[]).push({event:'outbound_click',...ev});if(window.gtag)gtag('event','outbound_click',ev)});
 const BL={avg:'평균',typ:'통상',min:'최소',ns:'기준 미표기'};
@@ -2021,7 +2069,7 @@ function calc(){
   const P=DATA.pairs[st.pair];$('#acct').classList.toggle('off',!!P.noComm);
   const all=DATA.brokers.filter(b=>b.calc).map(b=>({b,...cost(b)}));
   const list=all.filter(x=>x.c!=null),miss=all.filter(x=>x.c==null);
-  const spons=list.find(x=>x.b.sponsored);
+  const spons=null;
   const ok=x=>BS(x.b,st.pair)!=='min';   // 최소 스프레드만 공개한 곳은 최저 기준에서 뺀다
   const base=list.filter(ok),low=base.reduce((a,b)=>b.c<a.c?b:a,base[0]),high=base.reduce((a,b)=>b.c>a.c?b:a,base[0]);
   const mine=list.find(x=>x.b.id===st.cur),minc=low?low.c:null,maxc=Math.max(...list.map(x=>x.c));
@@ -2038,9 +2086,9 @@ function calc(){
     if(base.length<2)return `<p class="sq1">${n}</p><p class="sv num">1년 ${yr((low||list[0]).y)}</p><p class="sd">평균 비용을 확인한 곳이 한 곳뿐이라 차이는 계산하지 않습니다.</p>`;
     return `<p class="sq1">${n}, 가장 낮은 곳과 높은 곳의 차이</p><p class="sv num">1년 ${yr(high.y-low.y)}</p><p class="sd">가장 낮은 ${nm(low.b)} ${yr(low.y)}, 가장 높은 곳 ${yr(high.y)}</p>`})()
    +(P.noComm?'':`<p class="lgd"><i class="a"></i>스프레드<i class="c"></i>수수료</p>`);
-  $('#rows').innerHTML=rows.map(x=>`<div class="row ${x.b.sponsored?'spons':''} ${x===low?'best':''} ${x===mine?'mine':''}">
+  $('#rows').innerHTML=rows.map(x=>`<div class="row  ${x===low?'best':''} ${x===mine?'mine':''}">
     <div class="lg"><img src="${L[x.b.id]}" alt="${x.b.name}"></div>
-    <div class="meta">${x.b.sponsored?'<i>스폰서</i>':''}${x===mine?'<i>지금 브로커</i>':''}<b>${x.b.regs.slice(0,2).join(' · ')}</b> · ${st.acct=='raw'&&!x.nc?'왕복 수수료 $'+x.b.raw.comm:'수수료 없음'} · <span class="num">${src(AC(x.b,st.pair),st.pair)} ${sp1(x.sp)} ${P.unit}</span>
+    <div class="meta">${x===mine?'<i>지금 브로커</i>':''}<b>${x.b.regs.slice(0,2).join(' · ')}</b> · ${st.acct=='raw'&&!x.nc?'왕복 수수료 $'+x.b.raw.comm:'수수료 없음'} · <span class="num">${src(AC(x.b,st.pair),st.pair)} ${sp1(x.sp)} ${P.unit}</span>
       <div class="cb" aria-hidden="true"><i class="a" style="width:${x.cs/maxc*100}%"></i><i class="c" style="width:${x.cc/maxc*100}%"></i></div></div>
     <div class="one num"><small>1회</small>${fmt(x.c)}</div>
     <div class="cost num"><small>1년</small>${yr(x.y)}</div><a class="go" ${go(x.b.id,'calc')} aria-label="${x.b.name} 공식 사이트 열기">→</a></div>`).join('')
@@ -2048,12 +2096,12 @@ function calc(){
    +`<button class="mnote" type="button">계산 기준 보기</button>`+(()=>{const na=miss.filter(x=>BS(x.b,st.pair)==='none').map(x=>x.b.name),np=miss.filter(x=>BS(x.b,st.pair)!=='none').filter(x=>BS(x.b,st.pair)!='pending').map(x=>x.b.name),pd=miss.filter(x=>BS(x.b,st.pair)=='pending').map(x=>x.b.name);
       const t=[na.length?'로우 계좌 없음: '+na.join(', '):'',np.length?'공식 미공개: '+np.join(', '):'',pd.length?'확인 중: '+pd.join(', '):''].filter(Boolean).join(' · ');return t?`<p class="miss">${t}</p>`:''})()
    +`<p class="miss">${P.noComm?DATA.note.idx:DATA.note.fx}</p>`
-   +`<p class="miss">비용이 낮은 순으로 정렬합니다. 스폰서와 지금 쓰는 브로커는 위에 고정하고 표시합니다. 최소 스프레드만 공개한 곳은 실제 비용이 더 클 수 있어 뒤에 둡니다. 브로커 링크 가운데 일부는 제휴 링크로 바뀔 수 있으며, 그 경우 계좌 개설 때 저희가 대가를 받습니다.</p>`;
+   +`<p class="miss">비용이 낮은 순으로 정렬합니다. 지금 쓰는 브로커를 고르면 맨 위에 고정합니다. 최소 스프레드만 공개한 곳은 실제 비용이 더 클 수 있어 뒤에 둡니다. 브로커 링크 가운데 일부는 제휴 링크로 바뀔 수 있으며, 그 경우 계좌 개설 때 저희가 대가를 받습니다.</p>`;
 }
 calc();
 
 const LIC={"_note": "2026-12-12 확인. R=규제기관 명부를 직접 열어 확인, B=업체 공식 페이지, P=번호는 알지만 명부가 열리지 않아 재확인 중(키프로스 CySEC 접속 거부, 호주 ASIC 점검), C=확인 중. VFSC 번호는 명부에 회사 번호로 표시됨.", "checked": "2026.12.12", "b": {"fpmarkets": {"intl": "FP Markets Ltd (세인트루시아). 회사 등록 번호만 있고 금융 라이선스 번호는 찾지 못했습니다.", "rows": [["CySEC", "키프로스", "First Prudential Markets Ltd", "371/18", "P", "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/"], ["CMA", "케냐", "FP Markets Limited", "193", "R", "https://licensees.cma.or.ke/licenses/5/"], ["FSCA", "남아공", "FP Markets (Pty) Ltd", "50926", "B", "https://www.fpmarkets.com/fp-markets-group/"], ["FSA", "세이셸", "First Prudential Markets Limited", "SD130", "B", "https://www.fpmarkets.com/en-sc/fp-markets-group/"], ["ASIC", "호주", "First Prudential Markets Pty Ltd", "286354", "B", "https://www.fpmarkets.com/ko-kr/fp-markets-group/"]]}, "windsor": {"intl": "Windsor Brokers International Ltd (세이셸). 미국과 유럽경제지역을 뺀 나머지 지역을 맡는다고 안내합니다.", "rows": [["FSA", "세이셸", "Windsor Brokers International Ltd", "SD072", "B", "https://my.windsorbrokers.com/website-terms-conditions"], ["CMA", "케냐", "Windsor Markets (Kenya) Limited", "156", "R", "https://licensees.cma.or.ke/licenses/5/"], ["CySEC", "키프로스", "WB Trade EU Ltd (유럽 고객 전용, 옛 Windsor Brokers Ltd)", "030/04", "P", "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/37569/"], ["JSC", "요르단", "Seldon Investments (Jordan) Ltd", "", "C", "https://windsorbrokers.com/company/legal/"]]}, "tradequo": {"intl": "", "rows": [["FSA", "세이셸", "Trade Quo Global Ltd", "SD140", "B", "https://www.tradequo.com/"], ["FSCA", "남아공", "TradeQuo (Pty) Ltd", "54827", "B", "https://www.tradequo.com/"], ["CMA", "아랍에미리트", "TRADEQUOMARKETS FINANCIAL SERVICES L.L.C (고객 소개 업무만)", "", "C", "https://www.tradequo.com/"]]}, "orbis": {"intl": "", "rows": [["FSCA", "남아공", "Orbis Securities (Pty) Ltd", "54619", "B", "https://orbissecurities.com/"]]}, "tradingsphere": {"intl": "", "rows": [["FSA", "세이셸", "TOB Trading Ltd", "SD172", "B", "https://tradingsphere.com/"]]}, "pepperstone": {"intl": "", "rows": [["FCA", "영국", "Pepperstone Limited", "684312", "R", "https://register.fca.org.uk/s/firm?id=001b000000nQHG2AAO"], ["CySEC", "키프로스", "Pepperstone EU Limited", "388/20", "P", "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/88151/"], ["DFSA", "두바이", "Pepperstone Financial Services (DIFC) Limited", "F004356", "R", "https://www.dfsa.ae/public-register/firms/pepperstone-financial-services-difc-limited"], ["CMA", "케냐", "Pepperstone Markets Kenya Limited", "128", "R", "https://licensees.cma.or.ke/licenses/5/"], ["ASIC", "호주", "Pepperstone Group Limited", "414530", "B", "https://pepperstone.com/en-au/about-us"], ["SCB", "바하마", "Pepperstone Markets Limited", "SIA-F217", "B", "https://pepperstone.com/en/help-and-support/opening-an-account/is-pepperstone-licensed-and-regulated/"]]}, "icmarkets": {"intl": "Raw Trading Ltd (세이셸). 글로벌 사이트에 표시된 법인입니다.", "rows": [["CySEC", "키프로스", "IC Markets (EU) Ltd", "362/18", "P", "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/"], ["CMA", "케냐", "IC Markets (KE) Limited", "199", "R", "https://licensees.cma.or.ke/licenses/5/"], ["FSA", "세이셸", "Raw Trading Ltd", "SD018", "B", "https://ic.com/global/en/company/regulation"], ["ASIC", "호주", "International Capital Markets Pty Ltd", "335692", "B", "https://cdn.icmarkets.com/uploads/icmarkets_FSG%20April%202024.pdf"]]}, "xm": {"intl": "XM Global Limited (벨리즈)", "rows": [["CySEC", "키프로스", "Trading Point of Financial Instruments Ltd", "120/10", "P", "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/"], ["CMA", "케냐", "TPXMGLOBAL Kenya Limited", "233", "R", "https://licensees.cma.or.ke/licenses/5/"], ["FSC", "벨리즈", "XM Global Limited", "8557558", "B", "https://www.xm.com/kr/regulation"], ["ASIC", "호주", "Trading Point of Financial Instruments Pty Ltd", "", "C", ""]]}, "vantage": {"intl": "Vantage Global Limited (바누아투)", "rows": [["FCA", "영국", "Vantage Global Prime LLP", "590299", "R", "https://register.fca.org.uk/s/firm?id=001b000000NMgyIAAT"], ["ASIC", "호주", "Vantage Global Prime Pty Ltd", "428901", "P", "https://service.asic.gov.au/search/EntityDetail?LicenceNumber=428901&PermissionType=Australian+financial+services+licensees&licenceName=VANTAGE+GLOBAL+PRIME+PTY+LTD"], ["VFSC", "바누아투", "Vantage Global Limited (명부에 회사 번호로 표시)", "700271", "R", "https://www.vfsc.vu/financial-dealers-licensee-list/"], ["FSCA", "남아공", "Vantage Markets (Pty) Ltd", "51268", "B", "https://www.vantagemarkets.com/regulations/"]]}, "titanfx": {"intl": "Titan FX Limited (바누아투)", "rows": [["VFSC", "바누아투", "Titan FX Limited (명부에 회사 번호로 표시)", "40313", "R", "https://www.vfsc.vu/financial-dealers-licensee-list/"], ["FSC", "모리셔스", "Titan Markets", "GB20026097", "B", "https://titanfx.com/about-us/regulation"], ["FSC", "영국령 버진아일랜드", "Atlantic Markets Limited", "SIBA/L/23/1124", "B", "https://titanfx.com/about-us/regulation"]]}, "axi": {"intl": "AxiTrader LLC (세인트빈센트 그레나딘). 회사 등록 번호만 있고 금융 라이선스 번호는 찾지 못했습니다.", "rows": [["CySEC", "키프로스", "Solaris EMEA Ltd", "433/23", "B", "https://www.axi.com/int/legal-documentation/email-disclaimer"], ["FCA", "영국", "Axi Financial Services (UK) Ltd", "466201", "B", "https://www.axi.com/int/legal-documentation/email-disclaimer"], ["ASIC", "호주", "AxiCorp Financial Services Pty Ltd", "318232", "B", "https://www.axi.com/int/legal-documentation/email-disclaimer"], ["DFSA", "두바이", "AxiCorp Financial Services Pty Ltd (DIFC 지점)", "F003742", "B", "https://www.axi.com/int/legal-documentation/email-disclaimer"], ["FMA", "뉴질랜드", "AxiCorp Financial Services Pty Ltd", "518226", "B", "https://www.axi.com/int/legal-documentation/email-disclaimer"]]}, "cmc": {"intl": "CMC Markets Bermuda Limited (버뮤다)", "rows": [["FCA", "영국", "CMC Markets UK plc", "173730", "R", "https://register.fca.org.uk/s/firm?id=001b000000MfH7rAAF"], ["ASIC", "호주", "CMC Markets Asia Pacific Pty Limited", "238054", "B", "https://www.cmcmarkets.com/en-au/regulations"], ["BaFin", "독일", "CMC Markets Germany GmbH", "154814", "B", "https://www.cmcmarkets.com/en-ie/regulations"], ["BMA", "버뮤다", "CMC Markets Bermuda Limited", "", "B", "https://www.cmcmarkets.com/en/regulations"]]}}};
-let lcur='fpmarkets';
+let lcur='windsor';
 $('#lcb').innerHTML=DATA.brokers.filter(b=>LIC.b[b.id]).map(b=>`<button type="button" data-v="${b.id}" aria-label="${b.name}"><img src="${L[b.id]}" alt=""></button>`).join('');
 function licv(){const x=LIC.b[lcur],b=BK[lcur],G={R:'공식 명부',B:'업체 공시',P:'재확인 중',C:'확인 중'};
   document.querySelectorAll('#lcb button').forEach(e=>{const on=e.dataset.v===lcur;e.classList.toggle('on',on);e.setAttribute('aria-pressed',on)});
@@ -2064,38 +2112,39 @@ function licv(){const x=LIC.b[lcur],b=BK[lcur],G={R:'공식 명부',B:'업체 �
 $('#lcb').onclick=e=>{const t=e.target.closest('button');if(t){lcur=t.dataset.v;licv()}};licv();
 
 
-const order=['windsor','fpmarkets','tradequo','orbis','tradingsphere','pepperstone','icmarkets','xm','vantage','avatrade','axi','cmc','hfm','titanfx','fxpro','ig','tickmill','thinkmarkets'].filter(k=>BK[k]);
+const order=['windsor','tradingsphere','tradequo','fpmarkets','pepperstone','icmarkets','xm','vantage','avatrade','axi','cmc','hfm','titanfx','fxpro','ig','tickmill','thinkmarkets'].filter(k=>BK[k]);
 const sq=['axi','cmc','ig','xm','hfm'];
 const t=order.map(k=>`<img src="${L[k]}" alt="${k}" class="${sq.includes(k)?'sq':''}">`).join('');
 $('#track').innerHTML=t+t;
 
 
-const tabs=[['cost','스프레드 낮은 순'],['reg','확인한 라이선스 많은 순'],['dep','최소 입금 낮은 순']];
-let tab='cost';
+const FY={"axi": [2007, "https://www.axi.com/kr/company/about-axi"], "cmc": [1989, "https://www.cmcmarkets.com/ko"], "fpmarkets": [2005, "https://www.fpmarkets.com/ko-kr/education/faq/"], "icmarkets": [2007, "https://www.icmarkets.com.au/company/about-us"], "pepperstone": [2010, "https://pepperstone.com/en/about-us"], "titanfx": [2014, "https://titanfx.com/kr/about-us/company-profile"], "tradequo": [2020, "https://tradequo.com/company/faq/when-was-tradequo-founded"], "vantage": [2009, "https://www.vantagemarkets.com/about/"], "windsor": [1988, "https://windsorbrokers.com/company/"]};
+const tabs=[['fy','설립이 빠른 순'],['cost','스프레드 낮은 순'],['reg','확인한 라이선스 많은 순'],['dep','최소 입금 낮은 순']];
+let tab='fy';
 $('#tabs').innerHTML=tabs.map(([k,v])=>`<button class="tab ${k==tab?'on':''}" data-k="${k}">${v}</button>`).join('');
 $('#tabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;tab=b.dataset.k;$('#tabs').querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));rank()};
 function rank(){
   const S=b=>b.standard.spread.EURUSD,B=b=>b.standard.basis.EURUSD,avg=b=>B(b)==='avg';
-  const key={cost:b=>S(b)==null?1e4:S(b)+(avg(b)?0:100),reg:b=>-b.licn,dep:b=>b.dep==null?1e6:b.dep}[tab];
-  const has={cost:avg,reg:()=>true,dep:b=>b.dep!=null}[tab],val={cost:S,reg:b=>b.licn,dep:b=>b.dep}[tab];
-  const spons=DATA.brokers.find(b=>b.sponsored),rest=DATA.brokers.filter(b=>b!==spons).sort((a,b)=>key(a)-key(b)),rows=[spons,...rest],ok=rows.filter(has),mx=Math.max(...ok.map(val))||1;
+  const Y=b=>FY[b.id]&&FY[b.id][0],N=2026;const key={fy:b=>Y(b)||1e4,cost:b=>S(b)==null?1e4:S(b)+(avg(b)?0:100),reg:b=>-b.licn,dep:b=>b.dep==null?1e6:b.dep}[tab];
+  const has={fy:b=>!!Y(b),cost:avg,reg:()=>true,dep:b=>b.dep!=null}[tab],val={fy:b=>N-Y(b),cost:S,reg:b=>b.licn,dep:b=>b.dep}[tab];
+  const rest=DATA.brokers.slice().sort((a,b)=>key(a)-key(b)),rows=rest,ok=rows.filter(has),mx=Math.max(...ok.map(val))||1;
   const no=b=>1+rest.filter(x=>has(x)&&key(x)<key(b)).length;
-  const V=b=>tab==='cost'?(S(b)==null?'<em>확인 중</em>':(avg(b)?'':`<em>${BL[B(b)]}</em>`)+sp1(S(b))+'<small>핍</small>'):tab==='reg'?b.licn+'<small>건</small>':b.dep==null?`<em>${b.depT}</em>`:b.depT;
-  $('#rk').className='rank rv in k-'+tab+($('#rk').classList.contains('short')?' short':'');$('#rkh').textContent={cost:'EUR/USD 스프레드',reg:'확인한 라이선스',dep:'최소 입금'}[tab];
+  const V=b=>tab==='fy'?(Y(b)?`<a href="${FY[b.id][1]}" target="_blank" rel="noopener">${Y(b)}</a><small>년</small>`:'<em>확인 중</em>'):tab==='cost'?(S(b)==null?'<em>확인 중</em>':(avg(b)?'':`<em>${BL[B(b)]}</em>`)+sp1(S(b))+'<small>핍</small>'):tab==='reg'?b.licn+'<small>건</small>':b.dep==null?`<em>${b.depT}</em>`:b.depT;
+  $('#rk').className='rank rv in k-'+tab+($('#rk').classList.contains('short')?' short':'');$('#rkh').textContent={fy:'설립 연도',cost:'EUR/USD 스프레드',reg:'확인한 라이선스',dep:'최소 입금'}[tab];
   $('#rk tbody').innerHTML=rows.map(b=>`<tr>
-    <td class="n num">${b.sponsored||!has(b)?'—':no(b)}</td>
-    <td><div class="bk"><div class="lg"><img src="${L[b.id]}" alt="${b.name}"></div><div><a class="bkl" href="/brokers/${b.id}/"><b style="font-weight:600">${b.name}</b></a>${b.sponsored?'<small class="tag">스폰서</small>':''}</div></div></td>
+    <td class="n num">${has(b)?no(b):'—'}</td>
+    <td><div class="bk"><div class="lg"><img src="${L[b.id]}" alt="${b.name}"></div><div><a class="bkl" href="/brokers/${b.id}/"><b style="font-weight:600">${b.name}</b></a></div></div></td>
     <td class="sc"><div class="score num"><b>${V(b)}</b><div class="bar">${has(b)?`<i style="--w:${val(b)/mx}"></i>`:''}</div></div></td>
     <td class="sp2 num hide-t" data-l="EUR/USD ">${S(b)==null?'확인 중':src(b.standard,'EURUSD')+' '+sp1(S(b))+'핍'}</td>
     <td class="num md" data-l="최소 입금 ">${b.depS?`<a href="${b.depS}" target="_blank" rel="noopener">${b.depT}</a>`:b.depT}</td>
     <td class="rg regs hide-t">${b.regs.join(' · ')}</td>
     <td><a class="btn btn-ghost btn-sm" ${go(b.id,'rank')}>사이트 방문</a></td></tr>`).join('');
-  $('#rkn').textContent={cost:'일반 계좌의 EUR/USD 평균 스프레드로 순서를 정합니다. 평균을 공개하지 않은 곳은 순위 없이 뒤에 두고, 공개한 기준(최소, 기준 미표기)을 함께 적습니다.',reg:'규제기관 명부나 업체 공시에서 번호까지 확인한 라이선스 수입니다. 같은 수이면 같은 순위입니다. 수가 많다고 더 안전하다는 뜻은 아니며, 실제로 계약하는 법인을 확인하세요.',dep:'공식 페이지에 적힌 최소 입금액입니다. 같은 금액이면 같은 순위입니다. Axi의 $100은 최소가 아니라 권장 금액이라 순위에서 뺐습니다.'}[tab];
+  $('#rkn').textContent={fy:'각 브로커 공식 페이지에 적힌 연도입니다. 나라별 법인을 세운 해는 이보다 늦을 수 있습니다. Vantage는 연혁 문구, IC Markets는 호주 법인 사이트 기준입니다.',cost:'일반 계좌의 EUR/USD 평균 스프레드로 순서를 정합니다. 평균을 공개하지 않은 곳은 순위 없이 뒤에 두고, 공개한 기준(최소, 기준 미표기)을 함께 적습니다.',reg:'규제기관 명부나 업체 공시에서 번호까지 확인한 라이선스 수입니다. 같은 수이면 같은 순위입니다. 수가 많다고 더 안전하다는 뜻은 아니며, 실제로 계약하는 법인을 확인하세요.',dep:'공식 페이지에 적힌 최소 입금액입니다. 같은 금액이면 같은 순위입니다. Axi의 $100은 최소가 아니라 권장 금액이라 순위에서 뺐습니다.'}[tab];
 }
 rank();
 
 
-(function(){const A=$('#ca'),B=$('#cb'),o=DATA.brokers.map(b=>`<option value="${b.id}">${b.name}</option>`).join('');A.innerHTML=B.innerHTML=o;A.value='fpmarkets';B.value='pepperstone';
+(function(){const A=$('#ca'),B=$('#cb'),o=DATA.brokers.map(b=>`<option value="${b.id}">${b.name}</option>`).join('');A.innerHTML=B.innerHTML=o;A.value='tradequo';B.value='fpmarkets';
  const c=(a,k)=>{const v=a.spread[k];return v==null?{h:a.basis[k]==='pending'?'확인 중':a.basis[k]==='none'?'계좌 없음':'미공개'}:{v,avg:a.basis[k]==='avg',h:`<a href="${a.src[k]}" target="_blank" rel="noopener"><b>${sp1(v)}</b> ${DATA.pairs[k].unit}</a> <small>${BL[a.basis[k]]}</small>`}};
  const row=(t,x,y)=>{const w=x.avg&&y.avg&&x.v!==y.v;return `<tr><th scope="row">${t}</th><td class="${w&&x.v<y.v?'w':''}">${x.h}</td><td class="${w&&y.v<x.v?'w':''}">${y.h}</td></tr>`};
  const f=()=>{const x=BK[A.value],y=BK[B.value],R=['EURUSD','GBPUSD','USDJPY','XAUUSD'],p=k=>DATA.pairs[k].label,cm=b=>({h:b.raw.csrc?`<a href="${b.raw.csrc}" target="_blank" rel="noopener"><b>$${b.raw.comm}</b></a> <small>왕복</small>`:'계좌 없음'}),dp=b=>({h:b.depS?`<a href="${b.depS}" target="_blank" rel="noopener"><b>${b.depT}</b></a>`:b.depT}),g=t=>`<tr class="g"><th colspan="3">${t}</th></tr>`;
@@ -2104,7 +2153,7 @@ rank();
  A.onchange=B.onchange=()=>{f();pl()};const pl=()=>{const x=A.value,y=B.value;$('#cmpl').innerHTML=x===y?'':`<a class="link" href="/compare/${[x,y].sort().join('-vs-')}/">${BK[x].name} vs ${BK[y].name} 정리 페이지</a><a class="link" href="/compare/">다른 조합 보기</a>`};f();pl()})();
 
 
-(function(){const SP=[['windsor','Windsor Brokers'],['fpmarkets','FP Markets'],['tradequo','TradeQuo'],['orbis','Orbis'],['tradingsphere','TradingSphere']];
+(function(){const SP=[['windsor','Windsor Brokers'],['tradingsphere','TradingSphere'],['tradequo','TradeQuo'],['fpmarkets','FP Markets']];
 let i=0;const x=$('#spx');if(!x)return;
 setInterval(()=>{if(document.hidden)return;x.classList.add('out');setTimeout(()=>{i=(i+1)%SP.length;const[k,n]=SP[i];x.innerHTML=`<img src="${L[k]}" alt="${n}"><span class="hide-m">${n} 계좌 유형·수수료 확인</span>`;const A=$('#spa');A.href=BK[k].aff||BK[k].url;A.dataset.b=k;x.classList.remove('out')},350)},5000)})();
 
